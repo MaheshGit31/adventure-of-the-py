@@ -1,0 +1,3 @@
+# adventure of the py!
+
+### Adventure of the py is a Gen Alpha-based (very gen alpha vocabulary), very intense action-adventure text-based game that runs entireley on your terminal! It is the most basic Python ever, as it uses basic print commands, global commands, and inputs to make sure that it's understandable both for people who just want to play and people who want to inspect the code. it's an adventure where you must find the lost py (a gaunlet) that had been lost for years. It's a basic concept with basic lines, but has a great story to it.
